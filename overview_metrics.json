@@ -1,0 +1,12 @@
+{
+  "cleaned_transaction_rows": 2546482,
+  "weekly_product_store_records": 2343513,
+  "predictive_consecutive_week_rows": 271881,
+  "department_count": 40,
+  "week_min": 1,
+  "week_max": 102,
+  "total_sales": 7382582.79,
+  "average_unit_price": 2.4449918612260264,
+  "median_unit_price": 1.99,
+  "average_transaction_quantity": 1.3123324649457566
+}

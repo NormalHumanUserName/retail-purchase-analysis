@@ -1,0 +1,30 @@
+{
+  "training_observations": 208184,
+  "testing_observations": 63697,
+  "mae_original": 0.8945166485511211,
+  "rmse_original": 1.4488000200129698,
+  "r2_original": 0.17599971862040098,
+  "mae_clipped": 0.8940208492413343,
+  "rmse_clipped": 1.447608861416086,
+  "r2_clipped": 0.17735409675374092,
+  "baseline_mae": 0.8716109078920514,
+  "baseline_rmse": 1.716444787565797,
+  "baseline_r2": -0.15656527736405135,
+  "negative_predictions": 46,
+  "negative_prediction_pct": 0.07221690189490872,
+  "features": [
+    "PREV_WEEKLY_QUANTITY",
+    "PREV_UNIT_PRICE",
+    "PREV_WEEKLY_RETAIL_DISC",
+    "PREV_WEEKLY_COUPON_DISC",
+    "PREV_WEEKLY_COUPON_MATCH_DISC"
+  ],
+  "intercept": 1.296694981836823,
+  "coefficients": {
+    "PREV_WEEKLY_QUANTITY": 0.40728128615669457,
+    "PREV_UNIT_PRICE": -0.05219891888310338,
+    "PREV_WEEKLY_RETAIL_DISC": 0.11402680882290905,
+    "PREV_WEEKLY_COUPON_DISC": -0.06500445020202036,
+    "PREV_WEEKLY_COUPON_MATCH_DISC": 0.5452671128343636
+  }
+}
